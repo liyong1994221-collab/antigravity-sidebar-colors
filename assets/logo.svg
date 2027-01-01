@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="sc-chassis" x1="12" y1="6" x2="116" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2540"/>
+      <stop offset="45%" stop-color="#111629"/>
+      <stop offset="100%" stop-color="#080A14"/>
+    </linearGradient>
+    <linearGradient id="sc-rim" x1="16" y1="6" x2="112" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="32%" stop-color="#A78BFA" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="sc-aura" cx="28" cy="22" r="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.38"/>
+      <stop offset="52%" stop-color="#3B82F6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#080A14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sc-glow-r" cx="35" cy="36" r="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sc-glow-v" cx="35" cy="64" r="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sc-glow-g" cx="35" cy="92" r="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sc-ruby" x1="25" y1="26" x2="45" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A9C"/>
+      <stop offset="50%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#BE123C"/>
+    </linearGradient>
+    <linearGradient id="sc-violet" x1="25" y1="54" x2="45" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDD6FE"/>
+      <stop offset="46%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="sc-emerald" x1="25" y1="82" x2="45" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="52%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="sc-bar1" x1="53" y1="36" x2="103" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="sc-bar2" x1="53" y1="64" x2="96" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDE9FE" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.56"/>
+    </linearGradient>
+    <linearGradient id="sc-bar3" x1="53" y1="92" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D1FAE5" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="sc-glass" x1="16" y1="18" x2="112" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Anodized obsidian squircle -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#sc-chassis)"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#sc-aura)"/>
+  <rect x="7" y="7" width="114" height="114" rx="27" fill="none" stroke="url(#sc-rim)" stroke-width="2"/>
+
+  <!-- Recessed glass sidebar frame -->
+  <rect x="16" y="18" width="96" height="92" rx="16" fill="url(#sc-glass)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Row 1: Ruby Focus -->
+  <rect x="21" y="24" width="86" height="24" rx="8" fill="#F43F5E" fill-opacity="0.15" stroke="#FB7185" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="35" cy="36" r="16" fill="url(#sc-glow-r)"/>
+  <path d="M35 26.5 L44.5 36 L35 45.5 L25.5 36 Z" fill="url(#sc-ruby)"/>
+  <path d="M35 26.5 L44.5 36 L35 36 Z" fill="#FFFFFF" fill-opacity="0.42"/>
+  <path d="M35 26.5 L25.5 36 L35 36 Z" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="52" y="32" width="46" height="8" rx="4" fill="url(#sc-bar1)"/>
+
+  <!-- Row 2: Electric Violet Pinned -->
+  <rect x="21" y="52" width="86" height="24" rx="8" fill="#8B5CF6" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="35" cy="64" r="16" fill="url(#sc-glow-v)"/>
+  <path d="M35 54.5 L43.5 59.5 L43.5 68.5 L35 73.5 L26.5 68.5 L26.5 59.5 Z" fill="url(#sc-violet)"/>
+  <path d="M35 54.5 L43.5 59.5 L35 64 L26.5 59.5 Z" fill="#FFFFFF" fill-opacity="0.36"/>
+  <rect x="52" y="60" width="38" height="8" rx="4" fill="url(#sc-bar2)"/>
+
+  <!-- Row 3: Emerald Active/Done -->
+  <rect x="21" y="80" width="86" height="24" rx="8" fill="#10B981" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="35" cy="92" r="16" fill="url(#sc-glow-g)"/>
+  <circle cx="35" cy="92" r="8.5" fill="url(#sc-emerald)"/>
+  <path d="M30.5 88.8 A6 6 0 0 1 38.6 86.7" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="52" y="88" width="30" height="8" rx="4" fill="url(#sc-bar3)"/>
+</svg>
