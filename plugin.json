@@ -1,0 +1,12 @@
+{
+  "name": "sidebar-colors",
+  "displayName": "任务色标 (Sidebar Colors)",
+  "version": "2.1.0",
+  "description": "玄白工坊出品 · Antigravity 侧边栏任务色标与批量整理工作台：6 套高定图标风格、Shift 批选、50 步撤销、自动更新提醒与安全无损还原。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开任务色标工作台，用宝石棱面图标整理侧边栏任务",
+    "同步侧边栏颜色（立即执行并回读核验我在任务色标面板勾选的全部变更）",
+    "查看当前各颜色任务分布，并归档已完成任务"
+  ]
+}
