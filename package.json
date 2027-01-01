@@ -1,0 +1,43 @@
+{
+  "name": "antigravity-sidebar-colors",
+  "version": "2.1.0",
+  "description": "Visual color-tag, batch triage, safe undo, and lossless organizer workbench for Antigravity sidebar conversations (MCP App + CLI).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "antigravity-sidebar-colors": "./dist/server.mjs"
+  },
+  "main": "./dist/server.mjs",
+  "files": [
+    "dist/server.mjs",
+    "dist/app.html",
+    "src/",
+    "README.md",
+    "SKILL.md"
+  ],
+  "scripts": {
+    "build": "node ui/build.mjs",
+    "test": "node --test tests/core.test.mjs",
+    "start": "node dist/server.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-app",
+    "antigravity",
+    "sidebar",
+    "color-tags",
+    "productivity",
+    "task-organizer"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
